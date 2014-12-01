@@ -6,3 +6,6 @@
     * [Setting up Nativer SDK in your project](https://github.com/Transround/NativerSDK/wiki/How-to-integrate-Nativer-SDK#5setting-up-nativer-sdk-in-your-project)
     * [Protecting parts of your application from the Nativer SDK](https://github.com/Transround/NativerSDK/wiki/How-to-integrate-Nativer-SDK#6protecting-parts-of-your-application-from-the-nativer-sdk)
     * [Glossary](https://github.com/Transround/NativerSDK/wiki/How-to-integrate-Nativer-SDK#glossary)
+* [Installation](https://github.com/Transround/NativerSDK/wiki/Installation)
+    * [Common steps](https://github.com/Transround/NativerSDK/wiki/Installation#common-steps)
+    * [Using Gradle](https://github.com/Transround/NativerSDK/wiki/Installation#specific-installation-steps-for-gradle-users)
