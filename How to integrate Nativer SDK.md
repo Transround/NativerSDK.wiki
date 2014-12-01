@@ -130,7 +130,7 @@ Please add Android Support Library v7 to the Android library dependency to  Nati
     </intent-filter>
 </service>
 
-<activity android:name="com.transround.plugin.activity.RefreshScreen" />
+<activity android:name="com.transround.plugin.activity.RefreshScreen" android:exported="true"/>
 ```
 
 Please be careful, and make sure the above text is copied into your manifest file before the ``` </application>``` closing tag declaration.
@@ -210,4 +210,3 @@ Note: In order to try the translation feature you will also need the Nativer app
 <p><b>Nativer SDK</b>: A set of functions and libraries, which enable the host Application to become easily translatable in the Nativer Ecosystem</p>
 
 <p><b>Nativer Application</b>: This is Transround&rsquo;s own application, called Nativer, which implements majority of the functionality of the Nativer Ecosystem, like requesting localizations, downloading ready localizations, translate, proof reading, support, etc.</p>
-
