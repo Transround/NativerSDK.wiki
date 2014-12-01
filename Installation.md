@@ -15,7 +15,7 @@ Copy the following text sequence, and paste it into the **AndroidManifest.xml** 
     </intent-filter>
 </service>
 
-<activity android:name="com.transround.plugin.activity.RefreshScreen" />
+<activity android:name="com.transround.plugin.activity.RefreshScreen" android:exported="true"/>
 ```
 
 Please be careful, and make sure the above text is copied into your manifest file before the ``` </application>``` closing tag declaration.
