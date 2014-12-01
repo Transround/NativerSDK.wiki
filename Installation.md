@@ -1,6 +1,3 @@
-Installation
-------------
-
 #### Common steps
 
 Depending on the development environment or compiler you prefer to use there are some specific installation steps (described later in this readme), however independently of the IDE/compiler there are some common installation steps, too.
