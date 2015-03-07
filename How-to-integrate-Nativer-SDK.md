@@ -1,16 +1,16 @@
 This document describes how to 
-- integrate Nativer SDK under Eclipse IDE into your app to get dynamic language resource management capabilities
-- configure the Nativer Developer Console for managing your app language resources
-- test the integration
+* integrate Nativer SDK under Eclipse IDE into your app to get dynamic language resource management capabilities,
+* configure the Nativer Developer Console for managing your app language resources,
+* test the integration.
 
 
 Requirements
 ------------
 
-- Eclipse with ADT bundle
-- AspectJ plugin
-- Android v7 app compat library
-- Google API (minimum API level 15)
+* Eclipse with ADT bundle
+* AspectJ plugin
+* Android v7 app compat library
+* Google API (minimum API level 15)
 
 1.How does it work
 ------------------
