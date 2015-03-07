@@ -196,7 +196,7 @@ o	Register your app in the database
 o	Upload the resource files of your app and define the scope of translation
 
 
-<h1>7. Build and test the demo app project.</h1>
+<h1>8. Build and test the demo app project.</h1>
 
 <p></p>
 
@@ -206,8 +206,6 @@ o	Upload the resource files of your app and define the scope of translation
 The app will display an intro page that will help you to try Nativer localization features.
 
 <p></p>
-
-Note: In order to try the translation feature you will also need the Nativer app. The demo app will warn you that Nativer is needed and will redirect you to the Nativer download page on Google Play.
 
 </p>
 
