@@ -1,7 +1,6 @@
 This document describes how to 
 * integrate Nativer SDK under Eclipse IDE into your app to get dynamic language resource management capabilities,
-* configure the Nativer Developer Console for managing your app language resources,
-* test the integration.
+* configure the Nativer Developer Console for managing your app language resources.
 
 
 Requirements
