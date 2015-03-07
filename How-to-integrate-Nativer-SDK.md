@@ -1,4 +1,8 @@
-This document describes how to integrate Nativer SDK under Eclipse IDE into your app to get dynamic language resource management capabilities.
+This document describes how to 
+- integrate Nativer SDK under Eclipse IDE into your app to get dynamic language resource management capabilities
+- configure the Nativer Developer Console for managing your app language resources
+- test the integration
+
 
 Requirements
 ------------
@@ -183,6 +187,14 @@ protected void createMyContents() {
 <p>This way myAdapter won't be affected by the plugin but everything else will be.</p>
 
 <p>&nbsp;</p>
+
+<h1>7. Configure the Nativer Developer Console.</h1>
+
+•	In order to utilize the dynamic language resource management capabilities you need to register and configure your app in the Nativer Management Console:
+o	Register to the site
+o	Register your app in the database
+o	Upload the resource files of your app and define the scope of translation
+
 
 <h1>7. Build and test the demo app project.</h1>
 
