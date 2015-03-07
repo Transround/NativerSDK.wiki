@@ -1,6 +1,4 @@
-The aim of this readme is to describe how to integrate the App Localization Demo app with the Nativer SDK in order to try the localization capabilities of Nativer.
-
-If you would ilke to integrate Nativer SDK into your app please visit the [Nativer Developer Self Service site] (http://developer.nativer.com/) for further instructions.
+This document describes how to integrate Nativer SDK into your app under Eclipse IDE in order to get dynamic language resource management capabilities.
 
 Requirements
 ------------
@@ -13,7 +11,7 @@ Requirements
 1.How does it work
 ------------------
 
-To make your life easier, Nativer SDK uses AspectJ to make the necessary changes in your code instead of you. AspectJ is the Java implementation of Aspect Oriented Programming (AOP). The idea of AOP is to inject code fragments to well-defined places in an application without modifying the source code. AspectJ uses code weaving technology to inject additional code at compile time which means your source code remains intact but your compiled application will contain everything required.
+Nativer SDK uses AspectJ to make the necessary changes in your code instead of you. AspectJ is the Java implementation of Aspect Oriented Programming (AOP). The idea of AOP is to inject code fragments to well-defined places in an application without modifying the source code. AspectJ uses code weaving technology to inject additional code at compile time which means your source code remains intact but your compiled application will contain everything required.
 
 In order to compile code with aspects in Eclipse you need to install the <em>AspectJ Development Tools</em> plugin.
 
