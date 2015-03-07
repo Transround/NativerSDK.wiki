@@ -190,9 +190,8 @@ protected void createMyContents() {
 <h1>7. Configure the Nativer Developer Console.</h1>
 
 In order to utilize the dynamic language resource management capabilities you need to register and configure your app in the Nativer Management Console:
-* Register to the site
-* Register your app in the database
-* Upload the resource files of your app and define the scope of translation
+* Register to the site: [Register](http://nativer01.nativer.com/prod/admin/index.php?route=account/register)
+* Register your app and upload resources
 
 Once you finish with the setup on the management console, the backend will generate the test language resource file - so you can check easily the scope of dynamic resource management. 
 
